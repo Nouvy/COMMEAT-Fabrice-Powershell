@@ -42,7 +42,7 @@ $buttonDhcp.Add_Click({
     [string]$start = '192.168.31.40'
     [string]$stop = '192.168.31.90'
     [string]$mask = '255.255.255.0'
-    [int]$day = 8
+    [int]$day = 4
     [string]$dns = [Microsoft.VisualBasic.Interaction]::InputBox(
         "Veuillez saisir le serveur DNS", "DHCP", "8.8.8.8"
     )
